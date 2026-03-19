@@ -1,24 +1,39 @@
-# PRD (Lite)
+# PRD Lite
 
-## User stories
-- As a <user>, I want <capability>, so that <outcome>.
+## Goal
 
-## Requirements
-### Functional
-- R1:
-- R2:
+Deliver a local-first prioritization workspace that helps business and fintech operations teams decide which work items should be handled first and why.
 
-### Non-functional
-- Reliability:
-- Latency:
-- Security:
+## Users and jobs to be done
 
-## Acceptance criteria
-- AC1:
-- AC2:
+- Operations leader: review the backlog and understand which items should rise to the top under current business conditions.
+- Product manager: adjust weighting assumptions and compare how the queue changes.
+- Process improvement lead: defend prioritization decisions with a transparent factor breakdown.
 
-## Data requirements
-- Sources:
-- Schema:
-- Labeling:
-- Retention:
+## Functional requirements
+
+- Load a backlog from a local CSV file.
+- Score each work item using configurable weights for:
+  - business value
+  - urgency
+  - risk reduction
+  - customer impact
+  - implementation effort
+  - compliance importance
+- Penalize higher effort through a negative contribution.
+- Display a ranked list of items.
+- Show factor-by-factor contributions and explanation text for each item.
+- Support scenario comparison against baseline default weights.
+
+## Non-functional requirements
+
+- Runs locally with no external APIs.
+- Deterministic output for the same input and weights.
+- Reviewable logic with test coverage.
+- Portfolio-quality UX appropriate for an internal tool demo.
+
+## Success criteria
+
+- A reviewer can explain the top-ranked item without reading code.
+- Weight changes produce visible and understandable ranking shifts.
+- Tests pass for score correctness, ordering behavior, and edge cases.

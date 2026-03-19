@@ -1,0 +1,11 @@
+item_id,title,domain,team,owner,summary,business_value,urgency,risk_reduction,customer_impact,implementation_effort,compliance_importance
+WI-001,Messaging compliance fix,Fintech Operations,Platform Controls,Ava Chen,Resolve archival gaps for outbound customer messaging to reduce audit exposure and supervisory exceptions.,8,9,8,6,4,10
+WI-002,Payment failure issue,Payments,Payments Reliability,Marco Singh,Stabilize a recurring ACH failure pattern that is driving retries refund handling and contact-center volume.,10,10,7,9,6,7
+WI-003,Customer complaint trend investigation,Voice of Customer,Service Operations,Nina Patel,Investigate a spike in fee dispute complaints and identify whether a policy or tooling issue is driving escalations.,7,8,6,8,3,5
+WI-004,Identity verification enhancement,Fraud and Onboarding,Risk Operations,Jordan Brooks,Improve document review routing for edge-case identity checks with better exception handling and analyst guidance.,8,7,8,7,5,9
+WI-005,Call center workflow automation,Service Efficiency,Customer Operations,Elena Torres,Automate repetitive after-call work to reduce handle time and improve agent capacity during peak periods.,7,6,5,7,7,3
+WI-006,Collections strategy experiment,Lending Operations,Collections Analytics,Darius Reed,Test a revised treatment strategy for early-stage delinquency with tighter segmentation and outcome tracking.,8,5,6,5,5,6
+WI-007,Dashboard reliability defect,Internal Analytics,Business Intelligence,Sophie Kim,Fix intermittent refresh failures in the operations dashboard used for daily business reviews and escalations.,6,7,4,6,4,4
+WI-008,Document intake backlog issue,Back Office Operations,Document Processing,Maya Lopez,Reduce manual backlog growth in inbound document intake by triaging routing rules and queue handoffs.,7,8,7,7,6,6
+WI-009,Chargeback evidence package quality,Card Operations,Disputes Team,Isaac Green,Improve chargeback evidence completeness to lift win rates and reduce preventable loss exposure.,9,7,7,8,4,6
+WI-010,KYC refresh queue aging,Compliance Operations,KYC Operations,Priya Nair,Address aging items in periodic KYC refresh queues before service restrictions and regulator attention increase.,8,9,8,7,6,9
