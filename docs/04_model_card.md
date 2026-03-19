@@ -6,19 +6,26 @@ Decisioning Prioritization Engine
 
 ## System type
 
-Deterministic rules-based ranking system with configurable weights. This MVP is not a trained machine learning model.
+Deterministic rules-based ranking system with configurable weights. This is not a trained machine learning model.
+
+## Deployment context
+
+- Live demo: `https://decisioning-prioritization-engine-3gtdqy536k93znykdgurnd.streamlit.app/`
+- Runtime: Streamlit
+- Inputs: local CSV backlog plus user-controlled factor weights
 
 ## Intended use
 
 - Prioritize operational, product, compliance, and service backlog items
 - Support decision review meetings with transparent tradeoffs
-- Demonstrate explainable AI-style decision support in a portfolio setting
+- Demonstrate explainable decision support in a portfolio setting
 
 ## Out of scope
 
 - Autonomous prioritization without human review
 - Final regulatory or risk decisions
 - Production workflow execution or ticket routing
+- Capacity planning, dependency management, or staffing optimization
 
 ## Inputs
 
@@ -38,11 +45,22 @@ Deterministic rules-based ranking system with configurable weights. This MVP is 
 - Deterministic explanation text
 - Scenario comparison against baseline weights
 
+## Current observed behavior
+
+Under default weights, the current top-ranked items are:
+
+1. `Payment failure issue`
+2. `Messaging compliance fix`
+3. `KYC refresh queue aging`
+
+Under a compliance-heavy scenario, `Messaging compliance fix` moves from rank `2` to rank `1`.
+
 ## Limitations
 
 - Output quality depends on the quality and honesty of input scores.
-- Weighting choices can encode bias from the operating team.
+- Weighting choices can encode organizational bias.
 - The system cannot infer hidden dependencies, staffing limits, or strategic context unless those are represented in inputs.
+- The current explanation text is concise and intentionally shallow.
 
 ## Monitoring expectations
 
@@ -50,3 +68,4 @@ Deterministic rules-based ranking system with configurable weights. This MVP is 
 - Refresh the backlog dataset when business conditions change.
 - Watch for repeated cases where the ranking conflicts with domain-expert judgment.
 - Audit whether certain teams learn to overstate factor values to game the ranking.
+- Track whether explanation text continues to match the visible contribution values after changes.
