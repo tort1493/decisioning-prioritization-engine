@@ -1,13 +1,17 @@
 FROM python:3.11-slim
 
 WORKDIR /app
-COPY requirements.txt .
+
+COPY requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt
 
+COPY app ./app
+COPY data ./data
+COPY docs ./docs
 COPY src ./src
-COPY infra ./infra
+COPY README.md ./
 
 ENV PYTHONPATH=/app/src
-EXPOSE 8000
+EXPOSE 8501
 
-CMD ["uvicorn", "infra.api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["python", "-m", "streamlit", "run", "app/app.py", "--server.address=0.0.0.0", "--server.port=8501"]

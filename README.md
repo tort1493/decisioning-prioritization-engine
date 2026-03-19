@@ -4,6 +4,11 @@ Decisioning Prioritization Engine is a local-first Streamlit application for bus
 
 The portfolio story is an internal AI decision-support tool: credible enough for product and operations leaders to review, simple enough to run locally, and structured so a future learned ranking model can replace or augment the rules engine.
 
+## Demo
+
+- Primary live demo: local Streamlit app launched with `python -m streamlit run app/app.py`
+- Containerized demo: build and run the included `Dockerfile`
+
 ## What the app does
 
 - Loads a realistic synthetic backlog from `data/backlog_items.csv`
@@ -28,8 +33,8 @@ Backlog prioritization often breaks down when teams rely on spreadsheet intuitio
 
 ```bash
 pip install -r requirements.txt
-streamlit run app/app.py
-pytest
+python -m pytest
+python -m streamlit run app/app.py
 ```
 
 If `make` is available in your environment, the repository also includes:
@@ -47,6 +52,11 @@ make test
 - `data/backlog_items.csv`: synthetic fintech and operations backlog
 - `tests/test_prioritization_engine.py`: deterministic score and ranking tests
 - `docs/`: portfolio-grade product, architecture, evaluation, risk, and runbook artifacts
+
+## Final cleanup notes
+
+- The repo has been pruned to the prioritization app and its supporting artifacts.
+- Legacy monitoring, RAG, and API starter-template files have been removed.
 
 ## Included artifacts
 

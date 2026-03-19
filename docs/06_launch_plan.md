@@ -8,6 +8,12 @@ Internal demo for AI leadership, product leadership, operations managers, and po
 
 Demonstrate a credible first-version decision-support tool that shows transparent ranking logic and explainability for business operations prioritization.
 
+## Demo format
+
+- Live demo format for the portfolio: local Streamlit application
+- Launch command: `python -m streamlit run app/app.py`
+- Optional container demo: `docker build -t decisioning-prioritization-engine .` then `docker run -p 8501:8501 decisioning-prioritization-engine`
+
 ## Launch checklist
 
 - Validate local app run on a clean environment.
